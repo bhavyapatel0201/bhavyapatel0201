@@ -95,16 +95,13 @@ More on my [repositories page](https://github.com/bhavyapatel0201?tab=repositori
 ## Activity
 
 <p align="center">
-  <img width="100%" src="cards/stats.svg" alt="GitHub stats: stars, commits in the last 12 months, pull requests, issues, repositories contributed to, and my most used languages." />
+  <img width="100%" src="cards/city.svg" alt="My last 12 months of GitHub contributions as a 3D city, one building per day, with commits, pull requests, issues, streaks and my most used languages." />
 </p>
 <p align="center">
-  <img width="100%" src="cards/streak.svg" alt="Total contributions in the last 12 months, current streak and longest streak." />
+  <img width="100%" src="cards/fish.svg" alt="My contribution graph as a fish tank: the fish swims through the empty days and eats the food there, and the days with contributions stay." />
 </p>
 <p align="center">
-  <img width="100%" src="cards/activity.svg" alt="Bar chart of my GitHub contributions per month over the last year, with current streak, active days and busiest day." />
-</p>
-<p align="center">
-  <img width="100%" src="cards/graph.svg" alt="My GitHub contribution graph for the last year." />
+  <img width="100%" src="cards/activity.svg" alt="Bar chart of my GitHub contributions per month over the last year." />
 </p>
 
 ---

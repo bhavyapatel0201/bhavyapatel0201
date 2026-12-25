@@ -359,12 +359,12 @@ def main():
     print(f"{'STATIC preview' if STATIC else 'Animated build'} -> {OUT.relative_to(ROOT)}/")
     names = [hero()]
     for i, t in enumerate(CFG["tiles"]): names.append(tile(i, t))
-    if "stats" in DATA: names += [stats(), streak()]
     names.append(activity())
+    import scene3d
+    names += scene3d.build(sys.modules[__name__])
     nl = max(len(wrap(_blurb(r), "i400", 13, RW - 48, 4)) for r in CFG["repos"])
     hm = any(DATA.get("repos", {}).get(r["name"]) for r in CFG["repos"])
     for i, r in enumerate(CFG["repos"]): names.append(repo(i, r, nl, hm))
-    names.append(graph())
     names.append(contact())
     if STATIC:
         imgs = "".join(f'<img src="{n}.svg" width="{"32.5%" if n.startswith("tile") else "49%"}">' if n.startswith(("tile", "repo")) else f'<img src="{n}.svg">' for n in names)
